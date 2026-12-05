@@ -1,6 +1,10 @@
 # OutcomeLab — Local HTTP API Regression Testing
 
-![LetsCookTech Open Source Team banner](assets/letscooktech-open-source-team-banner.png)
+![LetsCookTech Open Source Team banner](docs/brand/team-banner.png)
+
+Check whether a webhook credits a payment once and whether an API change persists the expected data. Run the [local demo](#quickstart), then adapt an [example contract](examples/http/v2/) for your service.
+
+[Meet the team (MP4)](docs/brand/team-intro.mp4) · [Explore the studio](https://github.com/letscooktech-studio)
 
 OutcomeLab is an open-source CLI for stateful HTTP API testing. It checks webhook idempotency, invoice persistence, and inventory reservation behavior against a disposable local service or CI test environment. For example, it sends the same webhook twice, then reads the ledger to check that the payment was credited only once.
 
